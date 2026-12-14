@@ -102,6 +102,23 @@ Search for specific items on the go with the press of 2 keys, you even can add t
 List your choosen prime rewards at the end of your mission by clicking the "Confirm Listing" buttons, even for multiple items.
 If you really like this software, you even can post a review on the devs profile by the press of one button !
 
+# Removal/Uninstall
+
+WFInfo currently (may) utilize the following folders (outside of installation directory):
+```
+C:\Users\USERNAME\AppData\Roaming\WFInfo
+C:\ProgramData\WFInfo
+```
+To fully uninstall WFInfo, delete the program's directory and the folders listed above.
+
+### OR
+
+Paste this into your `Command Prompt`:
+```
+rmdir /s /q %appdata%\WFInfo
+rmdir /s /q C:\ProgramData\WFInfo
+```
+
 # Credits/Contact:
 
 **Kekasi:** u/RandomFacades (Reddit), Kekasi (Warframe), kekasi (Discord)
